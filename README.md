@@ -4,7 +4,7 @@ IT engineer and builder based in France, developing professional and personal to
 
 I started out in C and have followed the evolution of software ever since: from managed code (C#, Java) and data to Python, the web (from PHP to modern JavaScript frameworks), desktop, mobile, web apps, and IoT.
 
-Currently focused on **building with AI** — previously worked extensively in the **blockchain** space.
+Currently focused on **building with AI** - previously worked extensively in the **blockchain** space.
 
 ---
 
