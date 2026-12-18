@@ -17,7 +17,7 @@ Currently focused on **building with AI** - previously worked extensively in the
 
 ---
 
-### Featured Projects
+### Featured Public Projects
 
 - **[miroirspolaires](https://github.com/clodoweg/miroirspolaires)** — Source code for [miroirspolaires.fr](https://www.miroirspolaires.fr): deep-sky astrophotography, polar travel logs, and astronomy web tools.
 - **[PixInsight](https://github.com/clodoweg/PixInsight)** — Scripts and utilities for PixInsight astrophotography processing.
